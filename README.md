@@ -230,15 +230,4 @@ npm run lint     # Run ESLint
 - **Authentication** — HR admin login with role-based access
 - **Node version history** — track changes to each node over time
 
----
 
-## 👤 Submission Info
-
-- **GitHub Repo**: [Your GitHub Link Here]
-- **Tech**: React (Vite), React Flow, Zustand, Tailwind CSS v4
-- **Time taken**: ~4 hours
-- **Case Study**: Tredence Analytics — Full Stack Engineering Internship 2025
-
----
-
-> Built with ❤️ for the Tredence Analytics AI Agentic Platform Team
